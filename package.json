@@ -15,26 +15,26 @@
     "@astrojs/rss": "4.0.x",
     "@astrojs/sitemap": "3.7.x",
     "@resvg/resvg-js": "2.6.x",
-    "@tailwindcss/vite": "4.3.3",
-    "astro": "7.3.x",
+    "@tailwindcss/vite": "4.3.x",
+    "astro": "7.5.x",
     "dayjs": "1.11.x",
     "lodash.kebabcase": "4.1.x",
     "rehype-callouts": "2.2.x",
     "remark-collapse": "0.1.x",
     "remark-toc": "9.0.x",
-    "satori": "0.33.x",
+    "satori": "0.67.x",
     "sharp": "0.35.x",
     "slugify": "1.6.x",
-    "tailwindcss": "4.3.3"
+    "tailwindcss": "4.3.x"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.x",
-    "@pagefind/default-ui": "1.5.x",
-    "@shikijs/transformers": "4.4.x",
+    "@pagefind/default-ui": "1.6.x",
+    "@shikijs/transformers": "4.6.x",
     "@tailwindcss/typography": "0.5.x",
     "@types/lodash.kebabcase": "4.1.x",
-    "globals": "17.12.x",
-    "pagefind": "1.5.x",
-    "typescript": "7.0.x"
+    "globals": "17.15.x",
+    "pagefind": "1.6.x",
+    "typescript": "7.1.x"
   }
 }
